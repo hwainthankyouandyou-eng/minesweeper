@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>지뢰찾기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>지뢰찾기</h1>
+      <p class="hint">왼쪽 클릭: 열기 · 오른쪽 클릭: 깃발 · 첫 클릭은 항상 안전합니다</p>
+    </header>
+
+    <div class="toolbar">
+      <label class="difficulty">
+        난이도
+        <select id="difficulty">
+          <option value="easy">쉬움 (9×9, 10지뢰)</option>
+          <option value="medium">보통 (16×16, 40지뢰)</option>
+          <option value="hard">어려움 (16×30, 99지뢰)</option>
+        </select>
+      </label>
+      <div class="stats">
+        <span class="stat">지뢰: <strong id="minesLeft">0</strong></span>
+        <span class="stat">시간: <strong id="timer">0</strong>s</span>
+      </div>
+      <button type="button" class="btn-restart" id="restart" title="새 게임">😊</button>
+    </div>
+
+    <div class="board-wrap">
+      <div id="board" class="board" role="grid" aria-label="지뢰찾기 판"></div>
+    </div>
+
+    <p id="message" class="message" aria-live="polite"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
